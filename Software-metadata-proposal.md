@@ -1,0 +1,46 @@
+A file named SOFTWARE.JSN of the following form in the root directory (the indentation is optional):
+
+```JavaScript
+{
+  "product": "CHDK",
+  "version": "1.4.1.4768",
+  "build": "full",
+  "camera": {
+    "model": "0x3190000",
+    "platform": "ixus125_elph110hs",
+    "revision": "101a"
+  },
+  "source": {
+    "name": "CHDK",
+    "channel": "stable",
+    "url": "http://mighty-hoernsche.de"
+  },
+  "notes": [ "Disabled raw in auto mode" ]
+}
+```
+
+Properties:
+-----------
+
+* `product` - string, product name (e.g. "CHDK" or "SDM")
+* `version` - string, product version (four integers separated by periods)
+* `build` - string, build name ("full" or "update")
+* `camera` - mapping, camera details:
+  * `model` - string, prefixed hexadecimal model ID (handy in the Detect Camera step)
+  * `platform` - string, product-specific platform name (e.g. "n" or "n_facebook")
+  * `revision` - string, product-specific revision number (e.g. "100d" or "100e")
+* `source` - mapping, source distribution details (optional, may be absent in manual builds):
+  * `name` - string, distribution name (e.g. "CHDK" or "CHDK_DE")
+  * `channel` - string, distribution type (e.g. "stable" or "trunk")
+  * `url` - string, download page address
+* `notes` - string array, list of changes specific to version and camera
+
+Remarks:
+--------
+
+1. `notes` are a nice-to-have for the update scenario. However, that would require some sort of an API for getting the whole history going back to a specific version.
+
+Possible additions:
+-------------------
+
+* a hash of the remaining contents of the ZIP archive and a digital signature.
