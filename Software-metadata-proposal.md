@@ -29,9 +29,9 @@ Properties:
   * `version` - string, product version (four integers separated by periods)
   * `language` - string, product language (IETF BCP-47)
 * `build` - string, build name ("full" or "update")
-* `camera` - mapping, camera details:
-  * `platform` - string, product-specific platform name (e.g. "n" or "n_facebook")
-  * `revision` - string, product-specific revision number (e.g. "100d" or "100e")
+* `camera` - mapping, product-specific camera details:
+  * `platform` - string, platform name (e.g. "n" or "n_facebook")
+  * `revision` - string, firmware revision (e.g. "100d" or "100e")
 * `source` - mapping, source distribution details (optional, may be absent in manual builds):
   * `name` - string, distribution name (e.g. "CHDK" or "CHDK_DE")
   * `channel` - string, distribution type (e.g. "stable" or "trunk")
