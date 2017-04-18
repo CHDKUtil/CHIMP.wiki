@@ -2,8 +2,10 @@ A file named SOFTWARE.JSN of the following form in the root directory (the inden
 
 ```JavaScript
 {
-  "product": "CHDK",
-  "version": "1.4.1.4768",
+  "product": {
+    "name": "CHDK",
+    "version": "1.4.1.4768"
+  },
   "build": "full",
   "camera": {
     "model": "0x3190000",
@@ -22,8 +24,9 @@ A file named SOFTWARE.JSN of the following form in the root directory (the inden
 Properties:
 -----------
 
-* `product` - string, product name (e.g. "CHDK" or "SDM")
-* `version` - string, product version (four integers separated by periods)
+* `product` - mapping, product details:
+  * `name` - string, product name (e.g. "CHDK" or "SDM")
+  * `version` - string, product version (four integers separated by periods)
 * `build` - string, build name ("full" or "update")
 * `camera` - mapping, camera details:
   * `model` - string, prefixed hexadecimal model ID (handy in the Detect Camera step)
