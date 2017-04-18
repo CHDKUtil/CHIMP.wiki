@@ -9,7 +9,6 @@ A file named SOFTWARE.JSN of the following form in the root directory (the inden
   },
   "build": "full",
   "camera": {
-    "model": "0x3190000",
     "platform": "ixus125_elph110hs",
     "revision": "101a"
   },
@@ -31,7 +30,6 @@ Properties:
   * `language` - string, product language (IETF BCP-47)
 * `build` - string, build name ("full" or "update")
 * `camera` - mapping, camera details:
-  * `model` - string, prefixed hexadecimal model ID (handy in the Detect Camera step)
   * `platform` - string, product-specific platform name (e.g. "n" or "n_facebook")
   * `revision` - string, product-specific revision number (e.g. "100d" or "100e")
 * `source` - mapping, source distribution details (optional, may be absent in manual builds):
