@@ -1,2 +1,2 @@
-[[Software metadata proposal]]
-[[Camera metadata proposal]]
+* [[Software metadata proposal]]
+* [[Camera metadata proposal]]
