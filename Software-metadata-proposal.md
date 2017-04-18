@@ -24,8 +24,7 @@ A file named SOFTWARE.JSN of the following form in the root directory (the inden
     "name": "CHDK",
     "channel": "stable",
     "url": "http://mighty-hoernsche.de"
-  },
-  "notes": [ "Disabled raw in auto mode" ]
+  }
 }
 ```
 
@@ -50,15 +49,10 @@ Properties:
   * `name` - string, distribution name (e.g. "CHDK" or "CHDK_DE")
   * `channel` - string, distribution type (e.g. "stable" or "trunk")
   * `url` - string, download page address
-* `notes` - string array, list of changes specific to version and camera
-
-Remarks:
---------
-
-1. `notes` are a nice-to-have for the update scenario. However, that would require some sort of an API for getting the whole history going back to a specific version.
 
 Possible additions:
 -------------------
 
+* `notes` - string array, list of changes specific to version and camera (e.g. `[ "Disabled raw in auto mode" ]`) for use in the update scenario. However, that would require some sort of an API for getting the whole history going back to a specific version.
 * additional compiler details
-* a hash of the remaining contents of the ZIP archive and a digital signature.
+* a hash of the remaining contents of the ZIP archive and a digital signature
