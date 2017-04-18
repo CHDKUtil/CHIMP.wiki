@@ -7,10 +7,13 @@ A file named SOFTWARE.JSN of the following form in the root directory (the inden
     "version": "1.4.1.4768",
     "language": "en"
   },
-  "build": "full",
   "camera": {
     "platform": "ixus125_elph110hs",
     "revision": "101a"
+  },
+  "build": {
+    "type": "full",
+    "status": "alpha"
   },
   "compiler" : {
     "name": "GCC",
@@ -32,10 +35,12 @@ Properties:
   * `name` - string, product name (e.g. "CHDK" or "SDM")
   * `version` - string, product version (four integers separated by periods)
   * `language` - string, product language (IETF BCP-47)
-* `build` - string, build name ("full" or "update")
 * `camera` - mapping, product-specific camera details:
   * `platform` - string, platform name (e.g. "n" or "n_facebook")
   * `revision` - string, firmware revision (e.g. "100d" or "100e")
+* `build` - mapping, build details:
+  * `type` - string, build type ("full" or "update")
+  * `status` - string, build status (optional, e.g. "alpha")
 * `compiler` - mapping, compiler details:
   * `name` - string, compiler name (e.g. "GCC")
   * `version` - string, compiler version (e.g. "4.8.3")
