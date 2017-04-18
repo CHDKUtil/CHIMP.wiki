@@ -14,7 +14,7 @@ A file named `SOFTWARE.JSN` of the following form in the `METADATA` directory (t
     "revision": "101a"
   },
   "build": {
-    "type": "full",
+    "name": "full",
     "status": "alpha"
   },
   "compiler" : {
@@ -42,7 +42,7 @@ Properties:
   * `platform` - string, platform name (e.g. `n` or `n_facebook`)
   * `revision` - string, firmware revision (e.g. `101a`)
 * `build` - mapping, build details:
-  * `type` - string, build type (`full` or `update`)
+  * `name` - string, build name (`full` or `update`)
   * `status` - string, build status (e.g. `alpha` or `beta`, N/A in final builds)
 * `compiler` - mapping, compiler details:
   * `name` - string, compiler name (e.g. `GCC`)
