@@ -2,6 +2,7 @@ A file named SOFTWARE.JSN of the following form in the root directory (the inden
 
 ```JavaScript
 {
+  "version": "1.0",
   "product": {
     "name": "CHDK",
     "version": "1.4.1.4768",
@@ -31,6 +32,7 @@ A file named SOFTWARE.JSN of the following form in the root directory (the inden
 Properties:
 -----------
 
+* `version` - string, must be `1.0`
 * `product` - mapping, product details:
   * `name` - string, product name (e.g. `CHDK` or `SDM`)
   * `version` - string, product version (four integers separated by periods)
