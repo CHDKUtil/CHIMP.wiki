@@ -32,22 +32,22 @@ Properties:
 -----------
 
 * `product` - mapping, product details:
-  * `name` - string, product name (e.g. "CHDK" or "SDM")
+  * `name` - string, product name (e.g. `CHDK` or `SDM`)
   * `version` - string, product version (four integers separated by periods)
   * `created` - string, UTC product creation date (ISO 8601)
   * `language` - string, product language (IETF BCP-47)
 * `camera` - mapping, product-specific camera details:
-  * `platform` - string, platform name (e.g. "n" or "n_facebook")
-  * `revision` - string, firmware revision (e.g. "100d" or "100e")
+  * `platform` - string, platform name (e.g. `n` or `n_facebook`)
+  * `revision` - string, firmware revision (e.g. `101a`)
 * `build` - mapping, build details:
-  * `type` - string, build type ("full" or "update")
-  * `status` - string, build status (optional, e.g. "alpha")
+  * `type` - string, build type (`full` or `update`)
+  * `status` - string, build status (e.g. `alpha` or `beta`, N/A in final builds)
 * `compiler` - mapping, compiler details:
-  * `name` - string, compiler name (e.g. "GCC")
-  * `version` - string, compiler version (e.g. "4.8.3")
-* `source` - mapping, source distribution details (optional, may be absent in manual builds):
-  * `name` - string, distribution name (e.g. "CHDK" or "CHDK_DE")
-  * `channel` - string, distribution type (e.g. "stable" or "trunk")
+  * `name` - string, compiler name (e.g. `GCC`)
+  * `version` - string, compiler version (e.g. `4.8.3`)
+* `source` - mapping, source distribution details (N/A in manual builds):
+  * `name` - string, distribution name (e.g. `CHDK` or `CHDK_DE`)
+  * `channel` - string, distribution type (e.g. `stable` or `trunk`)
   * `url` - string, download page address
 
 Possible additions:
