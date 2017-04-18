@@ -1,4 +1,4 @@
-A file named SOFTWARE.JSN of the following form in the root directory (the indentation is optional):
+A file named `SOFTWARE.JSN` of the following form in the `METADATA` directory (the indentation is optional):
 
 ```JavaScript
 {
