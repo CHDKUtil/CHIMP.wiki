@@ -1,0 +1,31 @@
+A file named CAMERA.JSN of the following form in the METADATA directory (the indentation is optional):
+
+```JavaScript
+{
+  "version": "1.0",
+  "base": {
+    "make": "Canon",
+    "model": "Canon IXUS 127 HS"
+  },
+  "canon": {
+    "modelId": 0x3190000,
+    "firmwareRevision": 0x1010100
+  }
+}
+```
+
+Properties:
+-----------
+
+* `version` - string, must be `1.0`
+* `base` - mapping, base camera details:
+  * `make` - string, camera manufacturer
+  * `model` - string, camera model name
+* `canon` - mapping, Canon-specific camera details:
+  * `modelId` - integer, Canon model ID
+  * `firmwareRevision` - integer, Canon firmware revision
+
+Possible additions:
+-------------------
+
+* User selection (for N and N Facebook models)
