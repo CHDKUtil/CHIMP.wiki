@@ -12,6 +12,10 @@ A file named SOFTWARE.JSN of the following form in the root directory (the inden
     "platform": "ixus125_elph110hs",
     "revision": "101a"
   },
+  "compiler" : {
+    "name": "GCC",
+    "version": "4.8.3"
+  },
   "source": {
     "name": "CHDK",
     "channel": "stable",
@@ -32,6 +36,9 @@ Properties:
 * `camera` - mapping, product-specific camera details:
   * `platform` - string, platform name (e.g. "n" or "n_facebook")
   * `revision` - string, firmware revision (e.g. "100d" or "100e")
+* `compiler` - mapping, compiler details:
+  * `name` - string, compiler name (e.g. "GCC")
+  * `version` - string, compiler version (e.g. "4.8.3")
 * `source` - mapping, source distribution details (optional, may be absent in manual builds):
   * `name` - string, distribution name (e.g. "CHDK" or "CHDK_DE")
   * `channel` - string, distribution type (e.g. "stable" or "trunk")
@@ -46,4 +53,5 @@ Remarks:
 Possible additions:
 -------------------
 
+* additional compiler details
 * a hash of the remaining contents of the ZIP archive and a digital signature.
