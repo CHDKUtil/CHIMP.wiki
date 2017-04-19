@@ -29,8 +29,8 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
 }
 ```
 
-Properties:
------------
+Properties
+----------
 
 * `version` - string, must be `1.0`
 * `product` - mapping, product details:
@@ -52,9 +52,14 @@ Properties:
   * `channel` - string, distribution type (e.g. `stable` or `trunk`)
   * `url` - string, download page address
 
-Possible additions:
--------------------
+Possible additions
+------------------
 
 * `notes` - string array, list of changes specific to version and camera (e.g. `[ "Disabled raw in auto mode" ]`) for use in the update scenario. However, that would require some sort of an API for getting the whole history going back to a specific version.
 * additional compiler details
 * a hash of the remaining contents of the ZIP archive and a digital signature
+
+Reference implementation
+------------------------
+
+[Net.Chdk.Model.Software](https://github.com/CHDKUtil/Net.Chdk.Model.Software)
