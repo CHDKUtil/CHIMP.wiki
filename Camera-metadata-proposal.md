@@ -8,8 +8,8 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `CAMERA
     "model": "Canon IXUS 127 HS"
   },
   "canon": {
-    "modelId": 0x3190000,
-    "firmwareRevision": 0x1010100
+    "modelId": "0x3190000",
+    "firmwareRevision": "0x1010100"
   }
 }
 ```
@@ -22,8 +22,8 @@ Properties:
   * `make` - string, camera manufacturer
   * `model` - string, camera model name
 * `canon` - mapping, Canon-specific camera details:
-  * `modelId` - integer, Canon model ID
-  * `firmwareRevision` - integer, Canon firmware revision
+  * `modelId` - string, prefixed hexadecimal Canon model ID
+  * `firmwareRevision` - string, prefixed hexadecimal Canon firmware revision
 
 Possible additions:
 -------------------
