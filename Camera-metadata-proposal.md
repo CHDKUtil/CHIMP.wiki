@@ -1,4 +1,4 @@
-A file named `CAMERA.JSN` of the following form in the `METADATA` directory (the indentation is optional):
+The [[metadata directory|Metadata proposals]] shall contain a file named `CAMERA.JSN` of the following form (the indentation is optional):
 
 ```JavaScript
 {
