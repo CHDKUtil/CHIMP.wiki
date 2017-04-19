@@ -6,3 +6,4 @@ In case a dual-partition card is used, the metadata subdirectory shall reside on
 
 * [[Software metadata proposal]]
 * [[Camera metadata proposal]]
+* [[Manifest proposal]]
