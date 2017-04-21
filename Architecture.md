@@ -26,6 +26,7 @@ Metadata providers.
 
 - APIs
   - [CameraModel.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.CameraModel.Core) - camera model provider API
+  - [Software.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Software.Core) - software camera provider API
 
 
 Detectors
@@ -40,6 +41,7 @@ Metadata detectors.
   - [CameraModel.Core](https://github.com/CHDKUtil/Net.Chdk.Detectors.CameraModel.Core) - camera model detector APIs
 
 - Implementations
+  - [Core](https://github.com/CHDKUtil/Net.Chdk.Detectors.Core) - base metadata detector
   - [Card](https://github.com/CHDKUtil/Net.Chdk.Detectors.Card) - card detector
   - [Software](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software) - software detectors
   - [Software.Chdk](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software.Chdk) - CHDK product detector
