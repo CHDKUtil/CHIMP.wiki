@@ -1,0 +1,52 @@
+The code is divided across numerous repositories:
+
+Core
+====
+
+Shared/base projects.
+
+- [Core](https://github.com/CHDKUtil/Net.Chdk.Core)
+  - `Shared` project (`CommonAssemblyInfo.cs`)
+  - `Core` project (currently JSON only, consider moving to a separate `Json` project)
+
+Model
+=====
+
+Metadata models.
+
+- [Card](https://github.com/CHDKUtil/Net.Chdk.Model.Card) - card model
+- [Software](https://github.com/CHDKUtil/Net.Chdk.Model.Software) - model for the [[software metadata proposal]]
+- [Camera](https://github.com/CHDKUtil/Net.Chdk.Model.Camera) - model for the [[camera metadata proposal]]
+- [CameraModel](https://github.com/CHDKUtil/Net.Chdk.Model.CameraModel) - model for the [[camera model metadata proposal]]
+
+
+Providers
+=========
+
+Metadata providers.
+- [CameraModel.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.CameraModel.Core) - camera model provider API
+
+
+Detectors
+=========
+
+Metadata detectors.
+
+- [Card](https://github.com/CHDKUtil/Net.Chdk.Detectors.Card) - card detector
+- [Card.Core](https://github.com/CHDKUtil/Net.Chdk.Detectors.Card.Core) - card detector API
+- [Software](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software) - software detectors
+- [Software.Chdk](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software.Chdk) - CHDK product detector
+- [Software.Core](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software.Core) - software detector APIs
+- [Camera](https://github.com/CHDKUtil/Net.Chdk.Detectors.Camera) - camera detectors
+- [Camera.Core](https://github.com/CHDKUtil/Net.Chdk.Detectors.Camera.Core) - camera detector APIs
+- [CameraModel](https://github.com/CHDKUtil/Net.Chdk.Detectors.CameraModel) - camera model detectors
+- [CameraModel.Core](https://github.com/CHDKUtil/Net.Chdk.Detectors.CameraModel.Core) - camera model detector APIs
+
+
+Watchers
+========
+
+System watchers.
+
+- [Card](https://github.com/CHDKUtil/Net.Chdk.Watchers.Card) - card watcher
+- [Card.Core](https://github.com/CHDKUtil/Net.Chdk.Watchers.Card.Core) - card watcher API
