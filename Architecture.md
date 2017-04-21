@@ -1,7 +1,7 @@
 The code is divided across numerous repositories:
 
 Core
-====
+----
 
 Shared/base projects.
 
@@ -10,7 +10,7 @@ Shared/base projects.
   - [Shared](https://github.com/CHDKUtil/Net.Chdk.Core/tree/master/src/Net.Chdk.Core) - `CommonAssemblyInfo.cs`
 
 Model
-=====
+-----
 
 Metadata models.
 
@@ -21,14 +21,14 @@ Metadata models.
 
 
 Providers
-=========
+---------
 
 Metadata providers.
 - [CameraModel.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.CameraModel.Core) - camera model provider API
 
 
 Detectors
-=========
+---------
 
 Metadata detectors.
 
@@ -44,7 +44,7 @@ Metadata detectors.
 
 
 Watchers
-========
+--------
 
 System watchers.
 
