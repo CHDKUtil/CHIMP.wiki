@@ -25,11 +25,6 @@ Properties
   * `modelId` - string, prefixed hexadecimal Canon model ID
   * `firmwareRevision` - string, prefixed hexadecimal Canon firmware revision
 
-Possible additions
-------------------
-
-* User selection (for N and N Facebook models)
-
 Reference implementation
 ------------------------
 [Net.Chdk.Model.Camera](https://github.com/CHDKUtil/Net.Chdk.Model.Camera)
