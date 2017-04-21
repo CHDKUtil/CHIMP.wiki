@@ -1,1 +1,4 @@
-Welcome to the ChdkUtility wiki!
+Check out the following:
+
+- [[Architecture]]
+- [[Metadata proposals]]
