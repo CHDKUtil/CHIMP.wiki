@@ -2,11 +2,11 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `MODEL.
 
 ```JavaScript
 {
-  "version": "1.0",
+  "version":"1.0",
   "names": [
-    "Canon PowerShot ELPH 115 IS",
-    "Canon IXUS 132",
-    "Canon IXY 90F"
+    "Canon PowerShot SD880 IS",
+    "Canon Digital IXUS 870 IS",
+    "Canon IXY Digital 920 IS"
   ]
 }
 ```
