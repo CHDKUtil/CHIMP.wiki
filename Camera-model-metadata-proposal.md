@@ -17,6 +17,8 @@ Properties
 * `version` - string, must be `1.0`
 * `names` - string array, camera model names
 
-Reference implementation
-------------------------
-[Net.Chdk.Model.CameraModel](https://github.com/CHDKUtil/Net.Chdk.Model.CameraModel)
+References
+----------
+
+* Model: [Net.Chdk.Model.CameraModel](https://github.com/CHDKUtil/Net.Chdk.Model.CameraModel)
+* Implementation: [Net.Chdk.Detectors.CameraModel](https://github.com/CHDKUtil/Net.Chdk.Detectors.CameraModel)
