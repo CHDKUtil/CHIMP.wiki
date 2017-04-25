@@ -57,7 +57,8 @@ Possible additions
 
 * `notes` - string array, list of changes specific to version and camera (e.g. `[ "Disabled raw in auto mode" ]`) for use in the update scenario. However, that would require some sort of an API for getting the whole history going back to a specific version.
 
-Reference implementation
-------------------------
+References
+----------
 
-[Net.Chdk.Model.Software](https://github.com/CHDKUtil/Net.Chdk.Model.Software)
+* Model: [Net.Chdk.Model.Software](https://github.com/CHDKUtil/Net.Chdk.Model.Software)
+* Implementaion: [Net.Chdk.Detectors.Software](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software)
