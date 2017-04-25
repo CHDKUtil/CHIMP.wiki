@@ -42,9 +42,9 @@ Properties
   * `platform` - string, platform name (e.g. `n` or `n_facebook`)
   * `revision` - string, firmware revision (e.g. `101a`)
 * `build` - mapping, build details:
-  * `name` - string, build name (`full` or `update`)
-  * `status` - string, build status (e.g. `alpha` or `beta`, N/A in final builds)
-* `compiler` - mapping, compiler details:
+  * `name` - string, build name (`full` or empty string)
+  * `status` - string, build status (e.g. `alpha` or `beta`, empty string in final builds)
+* `compiler` - mapping, compiler details (optional):
   * `name` - string, compiler name (e.g. `GCC`)
   * `version` - string, compiler version (e.g. `4.8.3`)
 * `source` - mapping, source distribution details (N/A in manual builds):
@@ -56,7 +56,6 @@ Possible additions
 ------------------
 
 * `notes` - string array, list of changes specific to version and camera (e.g. `[ "Disabled raw in auto mode" ]`) for use in the update scenario. However, that would require some sort of an API for getting the whole history going back to a specific version.
-* additional compiler details
 
 Reference implementation
 ------------------------
