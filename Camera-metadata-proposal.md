@@ -25,6 +25,8 @@ Properties
   * `modelId` - string, prefixed hexadecimal Canon model ID
   * `firmwareRevision` - string, prefixed hexadecimal Canon firmware revision
 
-Reference implementation
-------------------------
-[Net.Chdk.Model.Camera](https://github.com/CHDKUtil/Net.Chdk.Model.Camera)
+References
+----------
+
+* Model: [Net.Chdk.Model.Camera](https://github.com/CHDKUtil/Net.Chdk.Model.Camera)
+* Implementation: [Net.Chdk.Detectors.Camera](https://github.com/CHDKUtil/Net.Chdk.Detectors.Camera)
