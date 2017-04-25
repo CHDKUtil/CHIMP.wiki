@@ -5,17 +5,17 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
   "version": "1.0",
   "product": {
     "name": "CHDK",
-    "version": "1.4.1.4768",
-    "created": "2017-03-12T23:42Z",
+    "version": "1.4.1.4788",
+    "created": "2017-04-13T06:47:30Z",
     "language": "en"
   },
   "camera": {
-    "platform": "ixus125_elph110hs",
+    "platform": "ixus870_sd880",
     "revision": "101a"
   },
   "build": {
     "name": "full",
-    "status": "alpha"
+    "status": ""
   },
   "compiler" : {
     "name": "GCC",
@@ -24,7 +24,13 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
   "source": {
     "name": "CHDK",
     "channel": "stable",
-    "url": "http://mighty-hoernsche.de"
+    "url": "http://mighty-hoernsche.de/"
+  },
+  "hash": {
+    "name": "sha256",
+    "values": {
+      "diskboot.bin" : "c103034c6519735105e3bdeef183a4f80775f4cf1f3602e1e94c30926946dd75"
+    }
   }
 }
 ```
@@ -51,6 +57,11 @@ Properties
   * `name` - string, distribution name (e.g. `CHDK` or `CHDK_DE`)
   * `channel` - string, distribution type (e.g. `stable` or `trunk`)
   * `url` - string, download page address
+* `hash` - mapping, binary hash details:
+  * `name` - string, hash algorithm name (`sha256`, `sha384` or `sha512`)
+  * `values` - mapping, hash values:
+    * key - string, relative path to the binary file (lowercase, directory separator is `/`)
+    * value - string, hexadecimal hash value (lowercase, unprefixed)
 
 Possible additions
 ------------------
