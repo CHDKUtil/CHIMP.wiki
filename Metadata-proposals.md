@@ -1,6 +1,4 @@
-In order to facilitate software and camera detection, files containing metadata shall be added under the `METADATA` subdirectory.
-
-Alternatively, `CANONMSC` could be used, although that would result in undesired side-effects (e.g., an additional warning produced by Windows Explorer during manual update).
+In order to facilitate software and camera detection, files containing metadata shall be added under the `_HDKMETA` subdirectory.
 
 In case a dual-partition card is used, the metadata subdirectory shall reside on the boot partition.
 
