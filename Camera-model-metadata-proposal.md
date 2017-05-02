@@ -21,4 +21,5 @@ References
 ----------
 
 * Model: [Net.Chdk.Model.CameraModel](https://github.com/CHDKUtil/Net.Chdk.Model.CameraModel)
-* Implementation: [Net.Chdk.Detectors.CameraModel](https://github.com/CHDKUtil/Net.Chdk.Detectors.CameraModel)
+* Detector: [Net.Chdk.Detectors.CameraModel](https://github.com/CHDKUtil/Net.Chdk.Detectors.CameraModel)
+* Validator: [Net.Chdk.Validators.CameraModel](https://github.com/CHDKUtil/Net.Chdk.Validators.CameraModel)
