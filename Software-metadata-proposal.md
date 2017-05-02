@@ -72,4 +72,5 @@ References
 ----------
 
 * Model: [Net.Chdk.Model.Software](https://github.com/CHDKUtil/Net.Chdk.Model.Software)
-* Implementaion: [Net.Chdk.Detectors.Software](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software)
+* Detector: [Net.Chdk.Detectors.Software](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software)
+* Validator: [Net.Chdk.Validators.Software](https://github.com/CHDKUtil/Net.Chdk.Validators.Software)
