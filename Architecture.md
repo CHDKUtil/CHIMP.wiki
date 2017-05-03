@@ -25,9 +25,14 @@ Providers
 Metadata providers.
 
 - APIs
+  - [Boot.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Boot.Core) - boot data provider API
   - [CameraModel.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.CameraModel.Core) - camera model provider API
+  - [Crypto.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Crypto.Core) - cryptography provider API
   - [Software.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Software.Core) - software camera provider API
 
+- Implementations
+  - [Boot](https://github.com/CHDKUtil/Net.Chdk.Providers.Boot) - boot data provider
+  - [Crypto](https://github.com/CHDKUtil/Net.Chdk.Providers.Crypto) - cryptography provider
 
 Detectors
 ---------
