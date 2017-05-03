@@ -54,6 +54,20 @@ Metadata detectors.
   - [CameraModel](https://github.com/CHDKUtil/Net.Chdk.Detectors.CameraModel) - camera model detectors
 
 
+Validators
+----------
+
+Metadata validators.
+
+- APIs
+  - [Core](https://github.com/CHDKUtil/Net.Chdk.Validators.Core) - generic validator API
+
+- Implementations
+  - [Software](https://github.com/CHDKUtil/Net.Chdk.Validators.Software) - software metadata validator
+  - [Camera](https://github.com/CHDKUtil/Net.Chdk.Validators.Camera) - camera metadata validator
+  - [CameraModel](https://github.com/CHDKUtil/Net.Chdk.Validators.CameraModel) - camera model metadata validator
+
+
 Watchers
 --------
 
