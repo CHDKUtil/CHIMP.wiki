@@ -74,7 +74,7 @@ Watchers
 System watchers.
 
 - APIs
-  - [Card.Core](https://github.com/CHDKUtil/Net.Chdk.Watchers.Card.Core) - card watcher API
+  - [Volume.Core](https://github.com/CHDKUtil/Net.Chdk.Watchers.Volume.Core) - volume watcher API
 
 - Implementations
-  - [Card](https://github.com/CHDKUtil/Net.Chdk.Watchers.Card) - card watcher
+  - [Volume](https://github.com/CHDKUtil/Net.Chdk.Watchers.Volume) - volume watcher
