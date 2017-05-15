@@ -59,7 +59,7 @@ Properties
   * `version` - string, compiler version (e.g. `4.8.3`)
 * `source` - mapping, source distribution details (N/A in manual builds):
   * `name` - string, distribution name (e.g. `CHDK` or `CHDK_DE`)
-  * `channel` - string, distribution type (`release` or `trunk`)
+  * `channel` - string, distribution type (`release` or `trunk` for CHDK, empty string for others)
   * `url` - string, download page address
 * `encoding` - mapping, binary encoding details:
   * `name` - string, encoding algorithm name (`dancingbits` or empty string)
