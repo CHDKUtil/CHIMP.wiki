@@ -63,7 +63,7 @@ Properties
   * `url` - string, download page address
 * `encoding` - mapping, binary encoding details:
   * `name` - string, encoding algorithm name (`dancingbits` or empty string)
-  * `data` - string, hexadecimal encoding key (lowercase, prefixed)
+  * `data` - string, hexadecimal encoding key (lowercase, N/A if `name` is empty)
 * `hash` - mapping, binary hash details:
   * `name` - string, hash algorithm name (`sha256`, `sha384` or `sha512`)
   * `values` - mapping, hash values:
