@@ -26,6 +26,10 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
     "channel": "release",
     "url": "http://mighty-hoernsche.de/"
   },
+  "encoding": {
+    "name": "dancingbits",
+    "data": "0x305020700010604"
+  },
   "hash": {
     "name": "sha256",
     "values": {
@@ -57,6 +61,9 @@ Properties
   * `name` - string, distribution name (e.g. `CHDK` or `CHDK_DE`)
   * `channel` - string, distribution type (`release` or `trunk`)
   * `url` - string, download page address
+* `encoding` - mapping, binary encoding details:
+  * `name` - string, encoding algorithm name (`dancingbits` or empty string)
+  * `data` - string, hexadecimal encoding key (lowercase, prefixed)
 * `hash` - mapping, binary hash details:
   * `name` - string, hash algorithm name (`sha256`, `sha384` or `sha512`)
   * `values` - mapping, hash values:
