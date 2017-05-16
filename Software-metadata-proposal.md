@@ -28,7 +28,7 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
   },
   "encoding": {
     "name": "dancingbits",
-    "data": "0x305020700010604"
+    "data": "0x35270164"
   },
   "hash": {
     "name": "sha256",
