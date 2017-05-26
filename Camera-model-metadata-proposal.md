@@ -1,4 +1,4 @@
-**This proposal has been RETIRED** and is only retained for reference.
+### This proposal has been RETIRED and is only retained for reference.
 
 The [[metadata directory|Metadata proposals]] shall contain a file named `MODEL.JSN` of the following form (the indentation is optional):
 
