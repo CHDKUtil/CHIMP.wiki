@@ -5,6 +5,7 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
   "version": "1.0",
   "product": {
     "name": "CHDK",
+    "category": "PS",
     "version": "1.4.1.4788",
     "created": "2017-04-13T06:47:30Z",
     "language": "en"
@@ -45,6 +46,7 @@ Properties
 * `version` - string, must be `1.0`
 * `product` - mapping, product details:
   * `name` - string, product name (e.g. `CHDK` or `SDM`)
+  * `category` - string, product category (`EOS` or `PS`)
   * `version` - string, product version (four integers separated by periods)
   * `created` - string, UTC product creation date (ISO 8601)
   * `language` - string, product language (IETF BCP-47)
