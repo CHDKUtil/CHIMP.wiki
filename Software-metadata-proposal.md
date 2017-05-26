@@ -47,7 +47,7 @@ Properties
 * `product` - mapping, product details:
   * `name` - string, product name (e.g. `CHDK` or `SDM`)
   * `category` - string, product category (`EOS` or `PS`)
-  * `version` - string, product version (four integers separated by periods)
+  * `version` - string, product version (2-4 integers separated by periods)
   * `created` - string, UTC product creation date (ISO 8601)
   * `language` - string, product language (IETF BCP-47)
 * `camera` - mapping, product-specific camera details:
