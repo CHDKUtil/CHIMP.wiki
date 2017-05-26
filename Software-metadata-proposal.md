@@ -16,7 +16,8 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
   },
   "build": {
     "name": "full",
-    "status": ""
+    "status": "",
+    "changeset": null
   },
   "compiler" : {
     "name": "GCC",
@@ -56,6 +57,7 @@ Properties
 * `build` - mapping, build details:
   * `name` - string, build name (`full` or empty string)
   * `status` - string, build status (e.g. `alpha` or `beta`, empty string in final builds)
+  * `changeset` - string, build changeset ID (N/A in SVN)
 * `compiler` - mapping, compiler details (optional):
   * `name` - string, compiler name (e.g. `GCC`)
   * `version` - string, compiler version (e.g. `4.8.3`)
