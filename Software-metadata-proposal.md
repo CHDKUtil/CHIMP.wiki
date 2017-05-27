@@ -18,7 +18,7 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
   "build": {
     "name": "full",
     "status": "",
-    "changeset": null,
+    "changeset": "4788",
     "creator": null
   },
   "compiler" : {
@@ -60,7 +60,7 @@ Properties
 * `build` - mapping, build details:
   * `name` - string, build name (`full` or empty string)
   * `status` - string, build status (e.g. `alpha` or `beta`, empty string in final builds)
-  * `changeset` - string, build changeset ID (N/A in SVN)
+  * `changeset` - string, build changeset (commit number in SVN, object ID in Mercurial)
   * `creator` - string, build creator (e.g. `jenkins@nightly`)
 * `compiler` - mapping, compiler details (optional):
   * `name` - string, compiler name (e.g. `GCC`)
