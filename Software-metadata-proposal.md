@@ -49,7 +49,7 @@ Properties
 * `version` - string, must be `1.0`
 * `product` - mapping, product details:
   * `name` - string, product name (e.g. `CHDK` or `SDM`)
-  * `category` - string, product category (`EOS` or `PS`)
+  * `category` - string, product category (`EOS` or `PS`, must match the subdirectory)
   * `version` - string, product version (2-4 integers separated by periods)
   * `versionPrefix` - string, product version prefix (e.g. `Nightly`)
   * `created` - string, UTC product creation date (ISO 8601)
