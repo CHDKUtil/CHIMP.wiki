@@ -3,9 +3,11 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
 ```JavaScript
 {
   "version": "1.0",
+  "category": {
+    "name": "PS"
+  },
   "product": {
     "name": "CHDK",
-    "category": "PS",
     "version": "1.4.1.4788",
     "versionPrefix": null,
     "created": "2017-04-13T06:47:30Z",
@@ -47,9 +49,10 @@ Properties
 ----------
 
 * `version` - string, must be `1.0`
+* `category` - mapping, category details:
+  * `name` - string, category name (`EOS` or `PS`, must match the subdirectory)
 * `product` - mapping, product details:
   * `name` - string, product name (e.g. `CHDK` or `SDM`)
-  * `category` - string, product category (`EOS` or `PS`, must match the subdirectory)
   * `version` - string, product version (2-4 integers separated by periods)
   * `versionPrefix` - string, product version prefix (e.g. `Nightly`)
   * `created` - string, UTC product creation date (ISO 8601)
