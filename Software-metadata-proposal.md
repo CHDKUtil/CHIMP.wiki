@@ -25,6 +25,7 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
   },
   "compiler" : {
     "name": "GCC",
+    "platform": "arm-none-eabi",
     "version": "4.8.3"
   },
   "source": {
@@ -67,6 +68,7 @@ Properties
   * `creator` - string, build creator (e.g. `jenkins@nightly`)
 * `compiler` - mapping, compiler details (optional):
   * `name` - string, compiler name (e.g. `GCC`)
+  * `platform` - string, target architecture (e.g. `arm-none-eabi`)
   * `version` - string, compiler version (e.g. `4.8.3`)
 * `source` - mapping, source distribution details (N/A in manual builds):
   * `name` - string, distribution name (e.g. `CHDK` or `CHDK_DE`)
