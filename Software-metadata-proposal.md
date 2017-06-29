@@ -10,6 +10,7 @@ The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWA
     "name": "CHDK",
     "version": "1.4.1.4788",
     "versionPrefix": null,
+    "versionSuffix": null,
     "created": "2017-04-13T06:47:30Z",
     "language": "en"
   },
@@ -56,6 +57,7 @@ Properties
   * `name` - string, product name (e.g. `CHDK` or `SDM`)
   * `version` - string, product version (2-4 integers separated by periods)
   * `versionPrefix` - string, product version prefix (e.g. `Nightly`)
+  * `versionSuffix` - string, product version prefix (e.g. `Beta4`)
   * `created` - string, UTC product creation date (ISO 8601)
   * `language` - string, product language (IETF BCP-47)
 * `camera` - mapping, product-specific camera details:
