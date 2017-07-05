@@ -1,4 +1,4 @@
 Check out the following:
 
-- [[Architecture]]
+- [[Version history]]
 - [[Metadata proposals]]
