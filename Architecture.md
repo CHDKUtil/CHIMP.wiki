@@ -32,7 +32,7 @@ Data providers.
   - [Boot.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Boot.Core) - boot data provider API
   - [CameraModel.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.CameraModel.Core) - camera model provider API
   - [Crypto.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Crypto.Core) - cryptography provider API
-  - [Software.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Software.Core) - software provider API
+  - [Software.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Software.Core) - software data provider API
 
 - Implementations
   - [Category](https://github.com/CHDKUtil/Net.Chdk.Providers.Category) - category data provider
@@ -40,7 +40,11 @@ Data providers.
   - [Boot](https://github.com/CHDKUtil/Net.Chdk.Providers.Boot) - boot data provider
   - [CameraModel](https://github.com/CHDKUtil/Net.Chdk.Providers.CameraModel) - camera model providers
   - [Crypto](https://github.com/CHDKUtil/Net.Chdk.Providers.Crypto) - cryptography provider
-  - [Software](https://github.com/CHDKUtil/Net.Chdk.Providers.Software) - software providers
+  - [Software](https://github.com/CHDKUtil/Net.Chdk.Providers.Software) - software data providers
+      - [Software.Product](https://github.com/CHDKUtil/Net.Chdk.Providers.Software.Product) - base classes for product-specific data providers
+      - [Software.Chdk](https://github.com/CHDKUtil/Net.Chdk.Providers.Software.Chdk) - CHDK software data providers
+      - [Software.Ml](https://github.com/CHDKUtil/Net.Chdk.Providers.Software.Ml) - ML software data providers
+      - [Software.Sdm](https://github.com/CHDKUtil/Net.Chdk.Providers.Software.Sdm) - SDM software data providers
 
 Detectors
 ---------
