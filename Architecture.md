@@ -79,6 +79,7 @@ Metadata validators.
   - [Core](https://github.com/CHDKUtil/Net.Chdk.Validators.Core) - generic validator API
 
 - Implementations
+  - [Base](https://github.com/CHDKUtil/Net.Chdk.Validators.Base) - base class for metadata validators
   - [Software](https://github.com/CHDKUtil/Net.Chdk.Validators.Software) - software metadata validator
   - [Camera](https://github.com/CHDKUtil/Net.Chdk.Validators.Camera) - camera metadata validator
   - [CameraModel](https://github.com/CHDKUtil/Net.Chdk.Validators.CameraModel) - camera model metadata validator
