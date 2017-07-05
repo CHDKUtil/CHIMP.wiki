@@ -61,7 +61,11 @@ Metadata detectors.
   - [Core](https://github.com/CHDKUtil/Net.Chdk.Detectors.Core) - base metadata detector
   - [Card](https://github.com/CHDKUtil/Net.Chdk.Detectors.Card) - card detector
   - [Software](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software) - software detectors
-  - [Software.Chdk](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software.Chdk) - CHDK product detector
+      - [Software.Binary](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software.Binary) - base classes for product-specific software detectors
+      - [Software.Chdk](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software.Chdk) - CHDK software detectors
+      - [Software.Fhp](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software.Fhp) - 400plus software detectors
+      - [Software.Ml](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software.Ml) - ML software detectors
+      - [Software.Sdm](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software.Sdm) - SDM software detectors
   - [Camera](https://github.com/CHDKUtil/Net.Chdk.Detectors.Camera) - camera detectors
   - [CameraModel](https://github.com/CHDKUtil/Net.Chdk.Detectors.CameraModel) - camera model detectors
 
