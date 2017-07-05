@@ -13,12 +13,13 @@ Shared/base projects.
 Model
 -----
 
-Metadata models.
+Data models.
+
 - [Card](https://github.com/CHDKUtil/Net.Chdk.Model.Card) - card model
+- [Category](https://github.com/CHDKUtil/Net.Chdk.Model.Category) - category model
 - [Software](https://github.com/CHDKUtil/Net.Chdk.Model.Software) - model for the [[software metadata proposal]]
 - [Camera](https://github.com/CHDKUtil/Net.Chdk.Model.Camera) - model for the [[camera metadata proposal]]
 - [CameraModel](https://github.com/CHDKUtil/Net.Chdk.Model.CameraModel) - model for the [[camera model metadata proposal]]
-
 
 Providers
 ---------
