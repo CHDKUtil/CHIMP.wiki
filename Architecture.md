@@ -24,17 +24,23 @@ Data models.
 Providers
 ---------
 
-Metadata providers.
+Data providers.
 
 - APIs
+  - [Category.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Category.Core) - category data provider API
+  - [Product.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Product.Core) - product data provider API
   - [Boot.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Boot.Core) - boot data provider API
   - [CameraModel.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.CameraModel.Core) - camera model provider API
   - [Crypto.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Crypto.Core) - cryptography provider API
-  - [Software.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Software.Core) - software camera provider API
+  - [Software.Core](https://github.com/CHDKUtil/Net.Chdk.Providers.Software.Core) - software provider API
 
 - Implementations
+  - [Category](https://github.com/CHDKUtil/Net.Chdk.Providers.Category) - category data provider
+  - [Product](https://github.com/CHDKUtil/Net.Chdk.Providers.Product) - product data provider
   - [Boot](https://github.com/CHDKUtil/Net.Chdk.Providers.Boot) - boot data provider
+  - [CameraModel](https://github.com/CHDKUtil/Net.Chdk.Providers.CameraModel) - camera model providers
   - [Crypto](https://github.com/CHDKUtil/Net.Chdk.Providers.Crypto) - cryptography provider
+  - [Software](https://github.com/CHDKUtil/Net.Chdk.Providers.Software) - software providers
 
 Detectors
 ---------
