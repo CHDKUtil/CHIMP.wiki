@@ -6,8 +6,9 @@ Core
 Shared/base projects.
 
 - [Core](https://github.com/CHDKUtil/Net.Chdk.Core)
-  - [Core](https://github.com/CHDKUtil/Net.Chdk.Core/tree/master/src/Net.Chdk.Core) - currently JSON only, consider moving to a separate `Json` project
-  - [Shared](https://github.com/CHDKUtil/Net.Chdk.Core/tree/master/src/Net.Chdk.Core) - `CommonAssemblyInfo.cs`
+  - [Shared](https://github.com/CHDKUtil/Net.Chdk.Core/tree/master/src/Net.Chdk.Core)
+  - [Core](https://github.com/CHDKUtil/Net.Chdk.Core/tree/master/src/Net.Chdk.Core)
+- [Json](https://github.com/CHDKUtil/Net.Chdk.Json)
 
 Model
 -----
