@@ -1,3 +1,5 @@
+Additional input for [[AddressMetaGenerator]].
+
 ```json
 {
   "m6": {
