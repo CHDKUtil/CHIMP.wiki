@@ -52,7 +52,7 @@ Properties
 
 * `version` - string, must be `1.0`
 * `category` - mapping, category details:
-  * `name` - string, category name (`EOS` or `PS`, must match the subdirectory)
+  * `name` - string, category name (`EOS`,`PS`, or `SCRIPT`, must match the subdirectory)
 * `product` - mapping, product details:
   * `name` - string, product name (e.g. `CHDK` or `SDM`)
   * `version` - string, product version (2-4 integers separated by periods)
@@ -63,7 +63,7 @@ Properties
 * `camera` - mapping, product-specific camera details:
   * `platform` - string, platform name (e.g. `n` or `n_facebook`)
   * `revision` - string, firmware revision (e.g. `101a`)
-* `build` - mapping, build details:
+* `build` - mapping, build details (optional in scripts):
   * `name` - string, build name (`full` or empty string)
   * `status` - string, build status (e.g. `alpha` or `beta`, empty string in final builds)
   * `changeset` - string, build changeset (commit number in SVN, object ID in Mercurial)
@@ -72,11 +72,11 @@ Properties
   * `name` - string, compiler name (e.g. `GCC`)
   * `platform` - string, target architecture (e.g. `arm-none-eabi`)
   * `version` - string, compiler version (e.g. `4.8.3`)
-* `source` - mapping, source distribution details (N/A in manual builds):
+* `source` - mapping, source distribution details (N/A in scripts and manual builds):
   * `name` - string, distribution name (e.g. `CHDK` or `CHDK_DE`)
   * `channel` - string, distribution type (`release` or `trunk` for CHDK, empty string for others)
   * `url` - string, download page address
-* `encoding` - mapping, binary encoding details:
+* `encoding` - mapping, binary encoding details (optional):
   * `name` - string, encoding algorithm name (`dancingbits` or empty string)
   * `data` - string, hexadecimal encoding key (lowercase, N/A if `name` is empty)
 * `hash` - mapping, binary hash details:
@@ -93,6 +93,6 @@ Possible additions
 References
 ----------
 
-* Model: [Net.Chdk.Model.Software](https://github.com/CHDKUtil/Net.Chdk.Model.Software)
-* Detector: [Net.Chdk.Detectors.Software](https://github.com/CHDKUtil/Net.Chdk.Detectors.Software)
-* Validator: [Net.Chdk.Validators.Software](https://github.com/CHDKUtil/Net.Chdk.Validators.Software)
+* Model: [Net.Chdk.Model.Software](https://github.com/CHDKUtil/CHIMP/tree/master/src/Net.Chdk.Model.Software)
+* Detector: [Net.Chdk.Detectors.Software](https://github.com/CHDKUtil/CHIMP/tree/master/src/Net.Chdk.Detectors.Software)
+* Validator: [Net.Chdk.Validators.Software](https://github.com/CHDKUtil/CHIMP/tree/master/src/Net.Chdk.Validators.Software)
