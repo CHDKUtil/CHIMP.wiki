@@ -2,7 +2,7 @@
 
 - Forward compatibility
 - Handle product-specific quirks on product level
-- Future-proof against cases like [url=https://chdk.setepontos.com/index.php?topic=13837.msg141175#msg141175]IXUS 185[/url]
+- Future-proof against cases like [IXUS 185](https://chdk.setepontos.com/index.php?topic=13837.msg141175#msg141175)
 
 # Quirks
 
