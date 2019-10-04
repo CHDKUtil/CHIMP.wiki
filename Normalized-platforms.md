@@ -14,14 +14,14 @@
 
 ### CHDK
 
-- n_facebook -> nfacebook
-- ixusw -> ixuswireless
+- `n_facebook` -> `nfacebook`
+- `ixusw` -> `ixuswireless`
 
 ### ML
 
-- 5dc -> 5d
-- eosm -> m
+- `5dc` -> `5d`
+- `eosm` -> `m`
 
 ## Remaining issues
 
-- EOS M6 Mark II - m6_2?
+- EOS M6 Mark II - `m6_2`?
