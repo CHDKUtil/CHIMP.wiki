@@ -4,6 +4,16 @@
 - Handle product-specific quirks on product level
 - Future-proof against cases like [IXUS 185](https://chdk.setepontos.com/index.php?topic=13837.msg141175#msg141175)
 
+## Rules
+
+- Use only the European model (if available)
+- Trim EOS and PowerShot prefixes (but keep IXUS)
+- Trim suffixes, e.g. IS
+- Translate Mark II to 2 etc.
+- Concatenate
+- Convert to lowercase
+- Separate by category (EOS M3 is PS, PowerShot SX70 HS is EOS)
+
 ## Quirks
 
 ### Common
