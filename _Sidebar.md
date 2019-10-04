@@ -1,4 +1,4 @@
 **[[Metadata Proposals]]**
 
-- [[Software|Software metadata proposal]]
+- [[Software|Software metadata]]
 - [[Manifest|Manifest proposal]]
