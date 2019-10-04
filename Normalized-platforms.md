@@ -31,6 +31,7 @@
 
 - `5dc` -> `5d`
 - `eosm` -> `m`
+- `eosm2` -> `m2`
 
 ## Remaining issues
 
