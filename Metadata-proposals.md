@@ -12,5 +12,5 @@ In order to facilitate software detection, files containing metadata shall be ad
 
 In case a dual-partition card is used, the metadata subdirectory shall reside on both partitions.
 
-* [[Software metadata proposal]]
+* [[Software metadata]]
 * [[Manifest proposal]]
