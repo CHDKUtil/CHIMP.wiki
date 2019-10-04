@@ -1,4 +1,4 @@
-The [[metadata directory|Metadata proposals]] shall contain a file named `SOFTWARE.JSN` of the following form (the indentation is optional):
+The [[metadata directory|Metadata]] shall contain a file named `SOFTWARE.JSN` of the following form (the indentation is optional):
 
 ```JavaScript
 {
