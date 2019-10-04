@@ -9,6 +9,8 @@ In order to facilitate software detection, files containing metadata shall be ad
         * PS
             * MODULES.JSN
             * SOFTWARE.JSN
+        * SCRIPT
+            * SOFTWARE.JSN
 
 In case a dual-partition card is used, the metadata subdirectory shall reside on both partitions.
 
