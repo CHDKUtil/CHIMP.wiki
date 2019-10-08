@@ -4,6 +4,7 @@ Additional input for [[AddressMetaGenerator]].
 {
   "m6": {
     "id": "0x32c5",
+    "id_address": "0xe1f20270",
     "revisions": {
       "100b": {
         "palette_buffer_ptr": "0x11d4c",
@@ -13,6 +14,7 @@ Additional input for [[AddressMetaGenerator]].
   },
   "m100": {
     "id": "0x32d1",
+    "id_address": "0xe1f20270",
     "revisions": {
       "100a": {
         "palette_buffer_ptr": "0x116f4",
