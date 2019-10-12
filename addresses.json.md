@@ -5,6 +5,7 @@ Additional input for [[AddressMetaGenerator]].
   "m6": {
     "id": "0x32c5",
     "id_address": "0xe1f20270",
+    "clear_overlays": true,
     "revisions": {
       "100b": {
         "revision_str_address": "0xe0431217",
@@ -16,6 +17,7 @@ Additional input for [[AddressMetaGenerator]].
   "m100": {
     "id": "0x32d1",
     "id_address": "0xe1f20270",
+    "clear_overlays": true,
     "revisions": {
       "100a": {
         "revision_str_address": "0xe047b5b3",
